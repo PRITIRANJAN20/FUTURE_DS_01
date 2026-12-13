@@ -1,2 +1,18 @@
-# FUTURE_DS_01
-Business Sales Performance Analytics | Future Interns Task 1
+# Business Sales Performance Analytics
+Future Interns | Data Science & Analytics | Task 1
+
+## Objective
+Analyze sales data to find what drives revenue and profit, and recommend where the business should focus to grow.
+
+## Dataset
+[Superstore Sales Dataset (Kaggle)](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final): sample retail data, used for practice.
+
+## Business Questions
+1. How are revenue and profit changing over time?
+2. Which products generate the most revenue?
+3. Which categories and sub-categories bring the most value?
+4. Which regions perform well, and which lag behind?
+5. Where should the business focus to grow faster?
+
+## Status
+In progress
