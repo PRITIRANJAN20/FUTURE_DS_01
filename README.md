@@ -18,7 +18,7 @@ Analyze sales data to find what drives revenue and profit, and recommend where t
 In progress
 
 ## Power BI Dashboard
-![Dashboard](dashboard.png)
+![Dashboard](Screenshot%202026-12-14%20073923.png)
 
 ## Key Insights
 - Sales 2.30M, profit 286.41K, margin 12.47%
