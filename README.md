@@ -16,3 +16,16 @@ Analyze sales data to find what drives revenue and profit, and recommend where t
 
 ## Status
 In progress
+
+## Power BI Dashboard
+![Dashboard](dashboard.png)
+
+## Key Insights
+- Sales 2.30M, profit 286.41K, margin 12.47%
+- Technology has the highest category sales
+- Tables, Bookcases and Supplies lose money (Tables the most)
+- West: sales 725.46K, profit 108.42K, margin 14.94%; Tables is profitable there
+- Sales generally peak late in the year and dip early
+
+## Recommendation
+Review pricing and discounts on Tables and Bookcases, region by region.
